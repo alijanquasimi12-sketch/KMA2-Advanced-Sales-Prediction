@@ -987,7 +987,7 @@ tr:hover td {
     font-family: 'Inter', sans-serif;
     font-size: 1.02rem;
     line-height: 1.9;
-    color: #d1d5db;
+    color: var(--text-muted);
     font-weight: 500;
     margin-bottom: 0.5rem;
     box-shadow: inset 0 0 40px rgba(46, 204, 113, 0.03);
@@ -1156,7 +1156,7 @@ tr:hover td {
 
 .sig-eco-body p {
     font-family: 'Inter', sans-serif;
-    color: #c8cdd5;
+    color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.6;
     margin: 0;
@@ -1194,7 +1194,7 @@ tr:hover td {
     font-family: 'Orbitron', sans-serif;
     font-size: 0.82rem;
     font-weight: 600;
-    color: #e2e8f0;
+    color: var(--text-muted);
     display: block;
     line-height: 1.4;
 }
@@ -1322,7 +1322,7 @@ tr:hover td {
     font-size: 1.08rem;
     font-style: italic;
     line-height: 1.9;
-    color: #d1d5db;
+    color: var(--text-muted);
     font-weight: 500;
     margin: 1rem 0 0;
     position: relative;
@@ -1764,7 +1764,7 @@ tr:hover td {
 }
 .dev-subtitle {
     font-family: 'Rajdhani', sans-serif;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 1.2rem;
     margin: 0;
     letter-spacing: 1px;
@@ -1816,7 +1816,7 @@ tr:hover td {
 }
 .dev-glass-card p {
     font-family: 'Inter', sans-serif;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.6;
     margin: 0;
@@ -1883,7 +1883,7 @@ tr:hover td {
     top: 2rem;
     right: 2.5rem;
     font-size: 2rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     cursor: pointer;
     transition: all 0.3s ease;
     z-index: 100;
@@ -2036,7 +2036,7 @@ tr:hover td {
 
 .stat-label {
     display: block;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-family: 'Rajdhani', sans-serif;
     font-size: 0.9rem;
     text-transform: uppercase;
@@ -2078,7 +2078,7 @@ tr:hover td {
 }
 
 .exec-conclusion p {
-    color: #e2e8f0;
+    color: var(--text-muted);
     font-size: 1.05rem;
     line-height: 1.7;
     margin: 0;
@@ -2195,7 +2195,7 @@ tr:hover td {
 .premium-hover:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4), inset 0 0 15px var(--hover-bg);
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: var(--text-muted);
 }
 
 /* Tooltips */
@@ -2206,7 +2206,7 @@ tr:hover td {
     visibility: hidden;
     width: 220px;
     background: var(--modal-bg);
-    color: #e2e8f0;
+    color: var(--text-muted);
     text-align: center;
     border-radius: 8px;
     padding: 10px;
@@ -2382,7 +2382,7 @@ tr:hover td {
 
 .overview-label {
     font-size: 0.85rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
@@ -2390,7 +2390,7 @@ tr:hover td {
 /* Section Title */
 .section-divider-title {
     font-size: 1.5rem;
-    color: #e2e8f0;
+    color: var(--text-muted);
     margin: 40px 0 20px 0;
     padding-bottom: 10px;
     border-bottom: 1px solid var(--border-glass);
@@ -2435,7 +2435,7 @@ tr:hover td {
 }
 
 .feature-card p {
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.9rem;
     line-height: 1.5;
 }
@@ -2483,7 +2483,7 @@ tr:hover td {
 }
 
 .pipeline-connector {
-    color: rgba(255, 255, 255, 0.2);
+    color: var(--text-muted);
     font-size: 1.2rem;
     animation: pulseConnector 2s infinite;
 }
@@ -2603,7 +2603,7 @@ tr:hover td {
 
 .report-label {
     font-size: 0.8rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.5px;
 }
@@ -2623,7 +2623,7 @@ tr:hover td {
 
 .kpi-label {
     font-size: 0.85rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     margin-bottom: 5px;
 }
 
@@ -2653,7 +2653,7 @@ tr:hover td {
     display: flex;
     justify-content: space-between;
     font-size: 0.95rem;
-    color: #e2e8f0;
+    color: var(--text-muted);
 }
 
 .budget-progress-bg {
@@ -2860,7 +2860,7 @@ tr:hover td {
 }
 
 .timeline-desc {
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.85rem;
     max-width: 200px;
 }
@@ -2868,7 +2868,7 @@ tr:hover td {
 .timeline-arrow {
     flex: 0.5;
     text-align: center;
-    color: rgba(255,255,255,0.2);
+    color: var(--text-muted);
     font-size: 1.5rem;
     animation: pulse 2s infinite;
 }
@@ -2903,7 +2903,7 @@ tr:hover td {
 .insight-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: var(--text-muted);
 }
 
 .insight-card-header {
@@ -2968,7 +2968,7 @@ tr:hover td {
 
 .insight-confidence {
     font-size: 0.85rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     display: flex;
     align-items: center;
     gap: 5px;
@@ -2998,7 +2998,7 @@ tr:hover td {
     overflow: hidden;
     transition: max-height 0.4s ease-out, padding 0.4s ease;
     background: rgba(0, 0, 0, 0.3);
-    color: #a0aec0;
+    color: var(--text-muted);
     color: var(--text-main);
     transition: all 0.3s ease;
 }
@@ -3055,7 +3055,7 @@ tr:hover td {
 }
 
 .timeline-desc {
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.85rem;
     max-width: 200px;
 }
@@ -3063,7 +3063,7 @@ tr:hover td {
 .timeline-arrow {
     flex: 0.5;
     text-align: center;
-    color: rgba(255,255,255,0.2);
+    color: var(--text-muted);
     font-size: 1.5rem;
     animation: pulse 2s infinite;
 }
@@ -3098,7 +3098,7 @@ tr:hover td {
 .insight-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: var(--text-muted);
 }
 
 .insight-card-header {
@@ -3163,7 +3163,7 @@ tr:hover td {
 
 .insight-confidence {
     font-size: 0.85rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     display: flex;
     align-items: center;
     gap: 5px;
@@ -3193,7 +3193,7 @@ tr:hover td {
     overflow: hidden;
     transition: max-height 0.4s ease-out, padding 0.4s ease;
     background: rgba(0, 0, 0, 0.3);
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.85rem;
     line-height: 1.5;
     padding: 0 20px;
@@ -3249,7 +3249,7 @@ tr:hover td {
 
 .adv-header-left p {
     margin: 0;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.9rem;
 }
 
@@ -3272,7 +3272,7 @@ tr:hover td {
 .adv-settings-tab {
     background: transparent;
     border: none;
-    color: #a0aec0;
+    color: var(--text-muted);
     padding: 15px 25px;
     text-align: left;
     font-size: 0.95rem;
@@ -3363,7 +3363,7 @@ tr:hover td {
 
 .adv-info p {
     margin: 0;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-size: 0.85rem;
 }
 
@@ -3398,7 +3398,7 @@ tr:hover td {
 
 .theme-option-box i {
     font-size: 1.5rem;
-    color: #a0aec0;
+    color: var(--text-muted);
 }
 
 .theme-option input:checked + .theme-option-box {
@@ -3454,7 +3454,7 @@ tr:hover td {
     right: 15px;
     top: 50%;
     transform: translateY(-50%);
-    color: #a0aec0;
+    color: var(--text-muted);
     pointer-events: none;
 }
 
@@ -3484,13 +3484,13 @@ tr:hover td {
 
 .ai-level-box h5 {
     margin: 0 0 5px 0;
-    color: #a0aec0;
+    color: var(--text-muted);
 }
 
 .ai-level-box p {
     margin: 0;
     font-size: 0.8rem;
-    color: #718096;
+    color: var(--text-muted);
 }
 
 .ai-level input:checked + .ai-level-box {
@@ -3540,12 +3540,12 @@ tr:hover td {
 
 .about-card ul li {
     font-size: 0.85rem;
-    color: #a0aec0;
+    color: var(--text-muted);
     margin-bottom: 5px;
 }
 
 .about-card ul li strong {
-    color: #e2e8f0;
+    color: var(--text-muted);
 }
 
 /* Premium Midnight Theme Styles */
@@ -3829,7 +3829,7 @@ button:active:not(:disabled), .btn:active:not(:disabled), .predict-btn:active:no
 .glass-card:hover {
     transform: translateY(-2px);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
-    border-color: rgba(255, 255, 255, 0.15);
+    border-color: var(--text-muted);
 }
 
 
@@ -3885,7 +3885,7 @@ button:active:not(:disabled), .btn:active:not(:disabled), .predict-btn:active:no
 .input-group label {
     display: block;
     margin-bottom: 8px;
-    color: #a0aec0;
+    color: var(--text-muted);
     font-weight: 500;
 }
 
@@ -4033,7 +4033,7 @@ button:active:not(:disabled), .btn:active:not(:disabled), .predict-btn:active:no
 }
 
 .exec-recommendation-premium p {
-    color: #e2e8f0;
+    color: var(--text-muted);
     line-height: 1.8;
     font-size: 1.1rem;
 }

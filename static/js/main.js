@@ -1065,7 +1065,7 @@ function generateBudgetVisualizer(tv, radio, newspaper, prediction) {
                 plugins: {
                     legend: {
                         position: 'bottom',
-                        labels: { color: '#e2e8f0', font: { family: 'Inter', size: 14 } }
+                        labels: { color: Chart.defaults.color, font: { family: 'Inter', size: 14 } }
                     }
                 },
                 animation: { animateScale: true, animateRotate: true }
@@ -1813,13 +1813,13 @@ async function compareScenarios() {
                         ${isWinner ? '<i class="fas fa-crown" style="color: #f1c40f; text-shadow: 0 0 10px rgba(241, 196, 15, 0.8);"></i> ' : ''}${r.name}
                     </h4>
                     <div style="display: flex; justify-content: space-between; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px;">
-                        <span style="color: #a0aec0;">Total Budget:</span> <strong style="color: var(--text-main);">$${r.total}k</strong>
+                        <span style="color: var(--text-muted);">Total Budget:</span> <strong style="color: var(--text-main);">$${r.total}k</strong>
                     </div>
                     <div style="display: flex; justify-content: space-between; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px;">
-                        <span style="color: #a0aec0;">Predicted Sales:</span> <strong style="color: #2ecc71;">${r.prediction.toFixed(2)}k</strong>
+                        <span style="color: var(--text-muted);">Predicted Sales:</span> <strong style="color: #2ecc71;">${r.prediction.toFixed(2)}k</strong>
                     </div>
                     <div style="display: flex; justify-content: space-between;">
-                        <span style="color: #a0aec0;">Est. ROI Ratio:</span> <strong style="color: var(--text-main);">${r.roi}x</strong>
+                        <span style="color: var(--text-muted);">Est. ROI Ratio:</span> <strong style="color: var(--text-main);">${r.roi}x</strong>
                     </div>
                 </div>
             `;
@@ -1910,19 +1910,19 @@ function renderComparisonCharts(results) {
                 y: {
                     beginAtZero: true,
                     grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                    ticks: { color: '#a0aec0' }
+                    ticks: { color: Chart.defaults.color }
                 },
                 x: {
                     grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                    ticks: { color: '#a0aec0' }
+                    ticks: { color: Chart.defaults.color }
                 }
             },
             plugins: {
-                legend: { labels: { color: '#ffffff' } },
+                legend: { labels: { color: Chart.defaults.color } },
                 tooltip: {
                     backgroundColor: 'rgba(0, 0, 0, 0.8)',
                     titleColor: '#D4AF37',
-                    bodyColor: '#fff',
+                    bodycolor: Chart.defaults.color,
                     borderColor: 'rgba(212, 175, 55, 0.3)',
                     borderWidth: 1
                 }
@@ -1965,12 +1965,12 @@ function renderComparisonCharts(results) {
                 r: {
                     angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
                     grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                    pointLabels: { color: '#a0aec0', font: { size: 12 } },
+                    pointLabels: { color: Chart.defaults.color, font: { size: 12 } },
                     ticks: { display: false }
                 }
             },
             plugins: {
-                legend: { position: 'bottom', labels: { color: '#ffffff', boxWidth: 12 } },
+                legend: { position: 'bottom', labels: { color: Chart.defaults.color, boxWidth: 12 } },
                 tooltip: {
                     backgroundColor: 'rgba(0, 0, 0, 0.8)',
                     titleColor: '#D4AF37'
